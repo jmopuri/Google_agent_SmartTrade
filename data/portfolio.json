@@ -1,0 +1,26 @@
+{
+  "positions": {
+    "INTC": {
+      "shares": 200.0,
+      "avg_price": 50.5,
+      "purchase_date": "2026-08-01"
+    }
+  },
+  "history": [
+    {
+      "date": "2026-08-01",
+      "ticker": "INTC",
+      "action": "BUY",
+      "shares": 100.0,
+      "price": 95.5
+    },
+    {
+      "date": "2026-08-01",
+      "ticker": "INTC",
+      "action": "BUY",
+      "shares": 100,
+      "price": 5.5,
+      "total_value": 550.0
+    }
+  ]
+}

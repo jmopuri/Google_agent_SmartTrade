@@ -1,0 +1,37 @@
+{
+  "10D Dip & Peak": {
+    "name": "10D Dip & Peak",
+    "description": "Buy on 10-day low with 5% budget, sell on 10-day high.",
+    "buy_window_days": 10,
+    "buy_cooldown_days": 5,
+    "allocation_pct": 0.05,
+    "sell_window_days": 10
+  },
+  "10D Dip Peak": {
+    "name": "10D Dip Peak",
+    "description": "Buy on 10-day low and sell on 10-day high.",
+    "buy_window_days": 10,
+    "buy_cooldown_days": 5,
+    "allocation_pct": 0.05,
+    "sell_window_days": 10,
+    "created_date": "2026-08-13"
+  },
+  "Buy-low-sell-high": {
+    "name": "Buy-low-sell-high",
+    "description": "Buy stock with 5% of budget when price drops 3 consecutive days. Sell when price rises 3 consecutive days at a price > 5% above the 3-day moving average and achieving at least 10% profit.",
+    "buy_window_days": 3,
+    "buy_cooldown_days": 3,
+    "allocation_pct": 0.05,
+    "sell_window_days": 3,
+    "created_date": "2026-08-13"
+  },
+  "Buy&Hold": {
+    "name": "Buy&Hold",
+    "description": "Buy $1000 worth of stock when price drops 10% below 20-day moving average (min 5 days cooldown). Sell when price reaches 10% above 20-day moving average AND at least 5% above the average purchase cost basis of open holdings.",
+    "buy_window_days": 20,
+    "buy_cooldown_days": 5,
+    "allocation_pct": 0.01,
+    "sell_window_days": 20,
+    "created_date": "2026-08-13"
+  }
+}
